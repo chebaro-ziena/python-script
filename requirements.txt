@@ -1,0 +1,7 @@
+requests
+psycopg2-binary
+python-dotenv
+
+
+# crontab -e
+# 0 2 * * * /path/to/venv/bin/python /path/to/sync_users.py >> /path/to/sync.log 2>&1
